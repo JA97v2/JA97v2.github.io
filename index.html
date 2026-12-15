@@ -49,36 +49,15 @@ nav .btn{padding:9px 16px;font-size:14px}
 /* hero */
 .hero{padding:80px 0 64px}
 .hero h1{font-size:clamp(34px,5vw,60px);max-width:18ch}
-.work>*,.close>*,.worlds>*{min-width:0}
+.work>*,.close>*{min-width:0}
 .hero h1 em{font-style:normal;color:var(--acc)}
 .hero .lede{font-size:18px;max-width:56ch;margin-top:20px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 
-/* demo y decisiones */
+/* demo */
 #demo{padding:56px 0 88px;scroll-margin-top:64px}
 #demo .lede{margin-bottom:28px}
-.why{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
-.why article{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
-.why article:first-child{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.why h3{font-size:19px;margin-bottom:8px}
-.why p{color:var(--mute);font-size:15px}
-.why article:first-child p{color:color-mix(in srgb,var(--bg) 74%,transparent)}
-
 section{padding:96px 0;border-top:1px solid var(--line)}
-
-/* two worlds */
-.worlds{display:grid;grid-template-columns:1fr 1fr;margin-top:44px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
-.world{padding:36px}
-.world + .world{border-left:1px solid var(--line)}
-.world .when{font-family:var(--mono);font-size:13px;color:var(--acc)}
-.world h3{font-size:22px;margin:6px 0 16px}
-.world ul{list-style:none;display:grid;gap:10px}
-.world li{padding-left:18px;position:relative;color:var(--mute)}
-.world li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:1px;background:var(--ink)}
-.world .took{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:15px}
-.world .took b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
-.bridge{grid-column:1/-1;padding:22px 36px;border-top:1px solid var(--line);background:var(--bg);font-size:16px}
-.bridge strong{color:var(--acc)}
 
 /* projects */
 .work{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-top:44px}
@@ -130,13 +109,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:900px){
-  .work,.close,.why{grid-template-columns:1fr}
+  .work,.close{grid-template-columns:1fr}
   .hero{padding:44px 0 40px}
   #demo{padding:36px 0 56px}
-  .worlds{grid-template-columns:1fr}
-  .world + .world{border-left:0;border-top:1px solid var(--line)}
-  .world,.feat{padding:26px}
-  .bridge{padding:20px 26px}
+  .feat{padding:26px}
   .track{grid-template-columns:1fr;gap:22px;padding-left:34px}
   .track::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
   .step::before{position:absolute;left:-34px;top:2px;margin:0}
@@ -159,7 +135,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <a class="brand" href="#top">Adrián Santamaria<span>.</span></a>
       <ul>
         <li><a href="#demo">Demo</a></li>
-        <li><a href="#perfil">Perfil</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#trayectoria">Trayectoria</a></li>
       </ul>
@@ -194,51 +169,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </div>
       </div>
       <div class="dm-sr" aria-live="polite" data-r="sr"></div>
-    </div>
-  </div>
-</section>
-
-<!-- Decisiones -->
-<section id="decisiones">
-  <div class="wrap">
-    <h2>Decisiones que tomé y por qué</h2>
-    <div class="why rv">
-      <article><h3>El técnico trabaja en papel</h3><p>En campo nadie debería pelear con el celular. La plataforma entra cuando vuelve el informe, sea un PDF, una nota corta o la foto de la hoja.</p></article>
-      <article><h3>La IA no aprueba trabajos eléctricos</h3><p>La opción está a la vista y desactivada. Autorizar una intervención de riesgo necesita a una persona que responda por ella.</p></article>
-      <article><h3>Si el informe no lo dice, no se da por hecho</h3><p>El ítem queda como no confirmado hasta que una persona lo confirme o el técnico lo aclare.</p></article>
-      <article><h3>La evidencia va junto a la propuesta</h3><p>Antes de elegir la causa, el supervisor puede abrir el diagrama unifilar y las lecturas. La IA sugiere, pero la respuesta la marca una persona.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- Perfil -->
-<section id="perfil">
-  <div class="wrap">
-    <h2>Conozco los dos lados del problema</h2>
-    <p class="lede">La mayoría de quienes construyen IA para mantenimiento nunca ha coordinado una cuadrilla. Yo empecé ahí.</p>
-
-    <div class="worlds rv">
-      <div class="world">
-        <div class="when">2017 - 2025</div>
-        <h3>Mantenimiento</h3>
-        <ul>
-          <li>Coordiné el grupo de mantenimiento de la red eléctrica de media tensión de una central de generación.</li>
-          <li>Administré contratos de mantenimiento electromecánico para plantas de generación.</li>
-          <li>Levanté y actualicé los planos eléctricos de una central hidroeléctrica.</li>
-        </ul>
-        <div class="took"><b>Lo que me dejó</b>Sé qué información necesita un técnico, qué se pierde entre el reporte y la orden de trabajo, y por qué una herramienta que estorba en campo se deja de usar.</div>
-      </div>
-      <div class="world">
-        <div class="when">2022 - hoy</div>
-        <h3>Sistemas de IA</h3>
-        <ul>
-          <li>Modelos de ML, OCR y un asistente con LLM sobre una plataforma en producción.</li>
-          <li>Un ERP a medida conectado a asistentes virtuales, de punta a punta.</li>
-          <li>Integraciones y liderazgo técnico de servicios de IA en una plataforma SaaS de mantenimiento.</li>
-        </ul>
-        <div class="took"><b>Lo que me dejó</b>Llevar IA a producción: contratos de datos, pruebas, servicios que otros equipos consumen y estándares que un equipo puede sostener.</div>
-      </div>
-      <div class="bridge">Juntas, las dos cosas me permiten diseñar IA <strong>a partir de cómo trabaja la gente</strong>, no de lo que el modelo sabe hacer.</div>
     </div>
   </div>
 </section>
