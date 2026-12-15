@@ -42,9 +42,6 @@ nav .btn{padding:8px 14px;font-size:13px}
 
 /* hero */
 .hero{padding:96px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;color:var(--acc2);border:1px solid rgba(94,234,212,.25);padding:6px 12px;border-radius:999px;margin-bottom:28px}
-.status i{width:7px;height:7px;border-radius:50%;background:var(--acc2);animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.3}}
 h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:700}
 h1 em{font-style:normal;color:var(--acc)}
 .lead{margin-top:24px;font-size:18px;color:var(--mute);max-width:560px}
@@ -118,7 +115,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   nav ul{display:none}
   section{padding:60px 0}
 }
-@media (prefers-reduced-motion:reduce){.flow,.status i{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -142,7 +139,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div class="wrap">
   <div class="hero">
     <div>
-      <div class="status"><i></i>Disponible para proyectos freelance</div>
       <h1>IA que <em>funciona en producción</em>, no solo en la demo.</h1>
       <p class="lead">Soy Adrián Santamaria, ingeniero y tech lead de IA. Diseño e implemento sistemas multiagente, integraciones y servicios de IA para plataformas reales, con la disciplina de quien antes mantuvo plantas hidroeléctricas que no se pueden caer.</p>
       <div class="cta">
@@ -308,8 +304,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <section id="contacto" class="contact">
   <div class="wrap">
     <div class="eyebrow">Contacto</div>
-    <h2>¿Tienes un proyecto de IA que necesita llegar a producción?</h2>
-    <p class="sub">Cuéntame qué quieres lograr. Te respondo con una primera idea de enfoque y alcance.</p>
+    <h2>Sumo mi experiencia a tu proyecto</h2>
+    <p class="sub">Si tienes una idea o un sistema de IA que necesita llegar a producción, cuéntame qué quieres lograr y miramos juntos cómo hacerlo.</p>
     <div class="cta">
       <a class="btn primary" id="mail" href="#contacto">Escríbeme por email</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/jasg97" target="_blank" rel="noopener">LinkedIn</a>
