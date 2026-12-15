@@ -3,119 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adrián Santamaria · IA aplicada y sistemas multiagente en producción</title>
-<meta name="description" content="Ingeniero y tech lead de IA. Diseño e implemento sistemas multiagente, integraciones y servicios de IA que funcionan en producción. Freelance.">
+<title>Adrián Santamaria · IA para mantenimiento y operación</title>
+<meta name="description" content="Lideré equipos de mantenimiento y hoy construyo sistemas de IA y multiagente para plataformas de mantenimiento y operación.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0e1116">
-<meta property="og:title" content="Adrián Santamaria · IA aplicada en producción">
-<meta property="og:description" content="Sistemas multiagente, integraciones y servicios de IA que funcionan en producción.">
+<meta property="og:title" content="Adrián Santamaria · IA para mantenimiento y operación">
+<meta property="og:description" content="Sistemas de IA y multiagente construidos por alguien que lideró equipos de mantenimiento.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1116'/%3E%3Cpath d='M36 8 18 36h12l-4 20 20-30H33z' fill='%23f5b83d'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2316181c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23e8590c'%3EAS%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#0e1116; --bg2:#141922; --line:#232b38; --text:#e8ecf2; --mute:#8d98aa;
-  --acc:#f5b83d; --acc2:#5eead4;
-  --sans:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --bg:#f5f6f4; --surface:#ffffff; --ink:#16181c; --mute:#5b616b; --line:#dfe2df;
+  --acc:#d9480f; --acc-ink:#ffffff; --code:#1d2026; --code-ink:#e6e8ea; --code-mute:#8b929c; --ok:#2f9e44;
+  --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121417; --surface:#1a1d21; --ink:#eceef0; --mute:#9aa1aa; --line:#2a2e34; --acc:#ff6b2c; --acc-ink:#16181c; --code:#0d0f12; --ok:#51cf66}
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-.mono{font-family:var(--mono)}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12}
+h2{font-size:clamp(28px,3.6vw,40px);max-width:22ch}
+.lede{color:var(--mute);font-size:17px;max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:var(--r);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.16,1,.3,1),background .2s}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--acc);color:var(--acc-ink)}
+.btn.primary:hover{transform:translateY(-1px)}
+.btn.line{border:1px solid var(--line);background:var(--surface)}
+.btn.line:hover{border-color:var(--mute)}
 
 /* nav */
-header{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-family:var(--mono);font-size:14px;color:var(--text);display:flex;align-items:center;gap:8px}
-.brand i{width:8px;height:8px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
-nav ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--mute)}
-nav ul a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;transition:transform .15s,background .15s,border-color .15s}
-.btn.primary{background:var(--acc);color:#14110a}
-.btn.primary:hover{transform:translateY(-1px);background:#ffc85a}
-.btn.ghost{border:1px solid var(--line);color:var(--text)}
-.btn.ghost:hover{border-color:var(--mute)}
-nav .btn{padding:8px 14px;font-size:13px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
+nav ul a{text-decoration:none;color:var(--mute)}
+nav ul a:hover{color:var(--ink)}
+nav .btn{padding:9px 16px;font-size:14px}
 
 /* hero */
-.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:700}
-h1 em{font-style:normal;color:var(--acc)}
-.lead{margin-top:24px;font-size:18px;color:var(--mute);max-width:560px}
-.cta{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:72px 0 88px}
+.hero h1{font-size:clamp(34px,4.2vw,50px)}
+.hero>*,.work>*,.close>*,.worlds>*{min-width:0}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero .lede{font-size:18px;max-width:46ch;margin-top:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 
-/* diagram */
-.diagram{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
-.diagram .cap{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:12px;text-align:center}
-.diagram text{font-family:var(--mono);font-size:10.5px;fill:var(--text)}
-.diagram .dim{fill:var(--mute)}
-.flow{stroke-dasharray:4 5;animation:dash 1.4s linear infinite}
-@keyframes dash{to{stroke-dashoffset:-18}}
+/* demo */
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 24px 60px -30px color-mix(in srgb,var(--ink) 35%,transparent)}
+.demo-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.demo-head b{color:var(--ink);font-weight:600}
+.tabs{display:flex;gap:6px;padding:14px 18px 0}
+.tabs button{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.report{margin:14px 18px;padding:14px 16px;border-left:3px solid var(--acc);background:var(--bg);border-radius:0 8px 8px 0;font-size:15px;min-height:76px}
+.report small{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}
+.arrow{font-size:12px;color:var(--mute);padding:0 18px;font-family:var(--mono)}
+pre{margin:10px 18px 0;background:var(--code);color:var(--code-ink);border-radius:8px;padding:14px 16px;font-family:var(--mono);font-size:12.5px;line-height:1.7;overflow-x:auto;min-height:214px}
+pre .k{color:#ffa94d} pre .s{color:#a9e34b} pre .n{color:#74c0fc} pre .c{color:var(--code-mute)}
+pre span.line{display:block;animation:lineIn .4s cubic-bezier(.16,1,.3,1) both}
+@keyframes lineIn{from{opacity:0;transform:translateY(4px)}}
+.valid{display:flex;align-items:center;gap:8px;padding:12px 18px 16px;font-size:13px;color:var(--mute)}
+.valid b{color:var(--ok);font-weight:600}
+.demo-note{font-size:12.5px;color:var(--mute);margin-top:12px}
 
-/* sections */
-section{padding:84px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;line-height:1.15;margin:10px 0 14px}
-.sub{color:var(--mute);max-width:640px;font-size:17px}
+section{padding:96px 0;border-top:1px solid var(--line)}
 
-/* story */
-.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
-.story p{color:#c3cad6;margin-bottom:16px}
-.story strong{color:var(--text)}
-.timeline{list-style:none;border-left:1px solid var(--line);padding-left:26px}
-.timeline li{position:relative;padding-bottom:26px}
-.timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--mute)}
-.timeline li.now::before{border-color:var(--acc);background:var(--acc)}
-.timeline .when{font-family:var(--mono);font-size:12px;color:var(--mute)}
-.timeline h3{font-size:16px;margin:2px 0}
-.timeline p{font-size:14px;color:var(--mute);margin:0}
+/* two worlds */
+.worlds{display:grid;grid-template-columns:1fr 1fr;margin-top:44px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.world{padding:36px}
+.world + .world{border-left:1px solid var(--line)}
+.world .when{font-family:var(--mono);font-size:13px;color:var(--acc)}
+.world h3{font-size:22px;margin:6px 0 16px}
+.world ul{list-style:none;display:grid;gap:10px}
+.world li{padding-left:18px;position:relative;color:var(--mute)}
+.world li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:1px;background:var(--ink)}
+.world .took{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:15px}
+.world .took b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
+.bridge{grid-column:1/-1;padding:22px 36px;border-top:1px solid var(--line);background:var(--bg);font-size:16px}
+.bridge strong{color:var(--acc)}
 
 /* projects */
-.grid{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
-.card:hover{border-color:#3a4558;transform:translateY(-2px)}
-.card.wide{grid-column:1/-1}
-.tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc2)}
-.card h3{font-size:20px;line-height:1.25;margin:10px 0 12px;letter-spacing:-.01em}
-.card p{color:#b4bdcb;font-size:15px}
-.card dl{margin-top:16px;display:grid;gap:12px}
-.card dt{font-family:var(--mono);font-size:11px;color:var(--acc);text-transform:uppercase;letter-spacing:.1em}
-.card dd{font-size:14.5px;color:#c3cad6}
-.chips{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--mono);font-size:11.5px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+.work{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-top:44px}
+.feat{background:var(--ink);color:var(--bg);border-radius:14px;padding:40px;display:flex;flex-direction:column}
+.feat .kind{font-family:var(--mono);font-size:13px;color:var(--acc)}
+.feat h3{font-size:28px;margin:10px 0 18px;max-width:20ch}
+.feat p{color:color-mix(in srgb,var(--bg) 72%,transparent);font-size:16px;margin-bottom:14px}
+.feat dl{display:grid;gap:16px;margin-top:8px}
+.feat dt{font-weight:600;font-size:14px;color:var(--bg)}
+.feat dd{color:color-mix(in srgb,var(--bg) 72%,transparent);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:28px}
+.tags span{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid currentColor;opacity:.75}
+.side{display:grid;gap:20px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.item .kind{font-family:var(--mono);font-size:12.5px;color:var(--mute)}
+.item h3{font-size:19px;margin:6px 0 10px}
+.item p{color:var(--mute);font-size:15px}
+.item .tags{padding-top:16px}
+.item .tags span{color:var(--mute)}
 
-/* services */
-.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.svc div{border-top:2px solid var(--acc);padding-top:18px}
-.svc h3{font-size:18px;margin-bottom:8px}
-.svc p{color:var(--mute);font-size:15px}
-.how{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
-.how div{counter-increment:s;font-size:14px;color:var(--mute)}
-.how div::before{content:"0" counter(s);display:block;font-family:var(--mono);color:var(--acc);font-size:13px;margin-bottom:6px}
-.how b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
-
-/* stack */
-.stack{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.stack h3{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
-.stack .chips{padding-top:0}
+/* timeline */
+.track{margin-top:48px;display:grid;grid-template-columns:repeat(6,1fr);position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.step{position:relative;padding-right:18px}
+.step::before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:var(--surface);border:2px solid var(--mute);margin-bottom:18px;position:relative}
+.step.field::before{border-color:var(--ink)}
+.step.ai::before{border-color:var(--acc)}
+.step.now::before{background:var(--acc);border-color:var(--acc)}
+.step .yr{font-family:var(--mono);font-size:13px;color:var(--mute)}
+.step h3{font-size:15.5px;margin:4px 0 6px;line-height:1.3}
+.step p{font-size:14px;color:var(--mute);line-height:1.5}
+.legend{display:flex;gap:22px;margin-top:28px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);margin-right:6px;vertical-align:-1px}
+.legend i.ai{border-color:var(--acc)}
 
 /* contact */
-.contact{text-align:center}
-.contact .sub{margin:0 auto}
-.contact .cta{justify-content:center}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:13px;font-family:var(--mono)}
+.close{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.close h2{font-size:clamp(32px,4.4vw,52px)}
+.close .cta{margin-top:28px}
+.asks{display:grid;gap:14px}
+.ask{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;font-size:15.5px}
+.ask b{display:block;margin-bottom:2px}
+.ask span{color:var(--mute);font-size:14.5px}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
-@media(max-width:860px){
-  .hero{grid-template-columns:1fr;padding:56px 0 48px;gap:40px}
-  .story,.grid,.svc,.stack{grid-template-columns:1fr}
-  .how{grid-template-columns:1fr 1fr}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .hero,.work,.close{grid-template-columns:1fr}
+  .hero{padding:44px 0 64px;gap:40px}
+  .worlds{grid-template-columns:1fr}
+  .world + .world{border-left:0;border-top:1px solid var(--line)}
+  .world,.feat{padding:26px}
+  .bridge{padding:20px 26px}
+  .track{grid-template-columns:1fr;gap:22px;padding-left:34px}
+  .track::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .step::before{position:absolute;left:-34px;top:2px;margin:0}
   nav ul{display:none}
-  section{padding:60px 0}
+  section{padding:64px 0}
 }
-@media (prefers-reduced-motion:reduce){.flow{animation:none}html{scroll-behavior:auto}}
+@media (max-width:480px){ .wrap{padding:0 18px} nav .btn{padding:8px 12px;font-size:13px} }
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  pre span.line{animation:none}
+}
 </style>
 </head>
 <body>
@@ -123,14 +163,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#top"><i></i>adrian.santamaria</a>
+      <a class="brand" href="#top">Adrián Santamaria<span>.</span></a>
       <ul>
-        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#perfil">Perfil</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#stack">Stack</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
       </ul>
-      <a class="btn primary" href="#contacto">Hablemos</a>
+      <a class="btn primary" href="#contacto">Cuéntame el problema</a>
     </nav>
   </div>
 </header>
@@ -139,63 +178,60 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div class="wrap">
   <div class="hero">
     <div>
-      <h1>IA que <em>funciona en producción</em>, no solo en la demo.</h1>
-      <p class="lead">Soy Adrián Santamaria, ingeniero y tech lead de IA. Diseño e implemento sistemas multiagente, integraciones y servicios de IA para plataformas reales, con la disciplina de quien antes mantuvo plantas hidroeléctricas que no se pueden caer.</p>
+      <h1>IA que entiende cómo se trabaja <em>en campo</em>.</h1>
+      <p class="lede">Lideré equipos de mantenimiento. Hoy construyo sistemas de IA y multiagente para plataformas de mantenimiento y operación.</p>
       <div class="cta">
-        <a class="btn primary" href="#contacto">Cuéntame tu caso →</a>
-        <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+        <a class="btn primary" href="#contacto">Cuéntame el problema</a>
+        <a class="btn line" href="#proyectos">Ver proyectos</a>
       </div>
     </div>
 
-    <div class="diagram" aria-hidden="true">
-      <svg viewBox="0 0 360 300" width="100%" role="img">
-        <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8z" fill="#5eead4"/></marker></defs>
-        <rect x="120" y="14" width="120" height="44" rx="8" fill="#1b2230" stroke="#f5b83d"/>
-        <text x="180" y="40" text-anchor="middle">Orquestador</text>
-        <g stroke="#5eead4" stroke-width="1.4" fill="none" marker-end="url(#ar)">
-          <path class="flow" d="M150 58 L70 118"/>
-          <path class="flow" d="M180 58 L180 118"/>
-          <path class="flow" d="M210 58 L290 118"/>
-        </g>
-        <g fill="#1b2230" stroke="#2f3a4d">
-          <rect x="20" y="120" width="100" height="40" rx="8"/>
-          <rect x="130" y="120" width="100" height="40" rx="8"/>
-          <rect x="240" y="120" width="100" height="40" rx="8"/>
-        </g>
-        <text x="70" y="145" text-anchor="middle">Agente datos</text>
-        <text x="180" y="145" text-anchor="middle">Agente OCR</text>
-        <text x="290" y="145" text-anchor="middle">Agente API</text>
-        <g stroke="#2f3a4d" fill="none"><path d="M70 160 V200 M180 160 V200 M290 160 V200"/></g>
-        <rect x="20" y="200" width="320" height="34" rx="8" fill="#141922" stroke="#2f3a4d" stroke-dasharray="3 4"/>
-        <text x="180" y="221" text-anchor="middle" class="dim">contratos JSON Schema · validación · trazas</text>
-        <rect x="20" y="248" width="320" height="34" rx="8" fill="#1b2230" stroke="#2f3a4d"/>
-        <text x="180" y="269" text-anchor="middle">Plataforma en producción</text>
-      </svg>
-      <div class="cap">arquitectura tipo · ilustrativa</div>
+    <div>
+      <div class="demo" id="demo">
+        <div class="demo-head"><span><b>Reporte de campo</b> a orden de trabajo</span><span>ejemplo</span></div>
+        <div class="tabs" role="tablist" aria-label="Ejemplos de reporte">
+          <button role="tab" aria-selected="true" data-i="0">Mecánico</button>
+          <button role="tab" aria-selected="false" data-i="1">Eléctrico</button>
+          <button role="tab" aria-selected="false" data-i="2">Preventivo</button>
+        </div>
+        <div class="report" id="report"></div>
+        <div class="arrow">↓ agente: extrae, clasifica y valida</div>
+        <pre id="out" aria-live="polite"></pre>
+        <div class="valid"><b>✓ válido</b> contra el esquema <span class="mono">orden_trabajo.json</span></div>
+      </div>
+      <p class="demo-note">Ejemplo ilustrativo del tipo de sistema que construyo: texto libre de un técnico convertido en datos que un sistema de mantenimiento puede usar.</p>
     </div>
   </div>
 </div>
 
-<!-- Trayectoria -->
-<section id="trayectoria">
+<!-- Perfil -->
+<section id="perfil">
   <div class="wrap">
-    <div class="eyebrow">Trayectoria</div>
-    <h2>De hidroeléctricas a IA en producción</h2>
-    <p class="sub">Un camino poco común que me dejó una ventaja: entiendo sistemas donde fallar cuesta caro.</p>
+    <h2>Conozco los dos lados del problema</h2>
+    <p class="lede">La mayoría de quienes construyen IA para mantenimiento nunca ha coordinado una cuadrilla. Yo empecé ahí.</p>
 
-    <div class="story">
-      <div>
-        <p>Empecé como ingeniero electricista: levantando planos de una central hidroeléctrica, coordinando equipos de mantenimiento de redes de media tensión y gestionando contratos de mantenimiento electromecánico de varias plantas de generación.</p>
-        <p>Ahí aprendí lo que separa un prototipo de un sistema serio: <strong>procedimientos, trazabilidad, tolerancia a fallos y responsabilidad por el resultado</strong>. Dentro de esa operación empecé a construir software: optimización de generación de energía, mejoras de backend y frontend y los primeros experimentos con agentes de IA.</p>
-        <p>Después di el salto completo al software: ML y OCR, asistentes con LLM, un ERP propio como CTO y, más recientemente, el liderazgo técnico de una suite de servicios de IA con flujos multiagente en una plataforma SaaS. Hoy trabajo por mi cuenta, llevando ese mismo estándar a proyectos de otras empresas.</p>
+    <div class="worlds rv">
+      <div class="world">
+        <div class="when">2017 - 2025</div>
+        <h3>Mantenimiento</h3>
+        <ul>
+          <li>Coordiné el grupo de mantenimiento de la red eléctrica de media tensión de una central de generación.</li>
+          <li>Administré contratos de mantenimiento electromecánico para plantas de generación.</li>
+          <li>Levanté y actualicé los planos eléctricos de una central hidroeléctrica.</li>
+        </ul>
+        <div class="took"><b>Lo que me dejó</b>Sé qué información necesita un técnico, qué se pierde entre el reporte y la orden de trabajo, y por qué una herramienta que estorba en campo se deja de usar.</div>
       </div>
-      <ul class="timeline">
-        <li class="now"><span class="when">2026 → hoy</span><h3>Consultor y desarrollador freelance</h3><p>IA aplicada, sistemas multiagente e integraciones.</p></li>
-        <li><span class="when">2025 – 2026</span><h3>Tech Lead de IA · plataforma SaaS</h3><p>De integraciones a liderar la estrategia técnica y los estándares de ingeniería del equipo de IA.</p></li>
-        <li><span class="when">2024 – 2025</span><h3>CTO · ERP con asistentes LLM</h3><p>Django, Next.js, despliegue a producción y APIs para asistentes virtuales.</p></li>
-        <li><span class="when">2022 – 2024</span><h3>ML Engineer y backend</h3><p>Clasificación, clustering, OCR y un asistente con LLM sobre Rails y Google Cloud.</p></li>
-        <li><span class="when">2017 – 2025</span><h3>Ingeniería en generación de energía</h3><p>Mantenimiento, contratos y software de optimización en plantas hidroeléctricas.</p></li>
-      </ul>
+      <div class="world">
+        <div class="when">2022 - hoy</div>
+        <h3>Sistemas de IA</h3>
+        <ul>
+          <li>Modelos de ML, OCR y un asistente con LLM sobre una plataforma en producción.</li>
+          <li>CTO de un ERP a medida conectado a asistentes virtuales.</li>
+          <li>Integraciones y liderazgo técnico de servicios de IA en una plataforma SaaS de mantenimiento.</li>
+        </ul>
+        <div class="took"><b>Lo que me dejó</b>Llevar IA a producción: contratos de datos, pruebas, servicios que otros equipos consumen y estándares que un equipo puede sostener.</div>
+      </div>
+      <div class="bridge">Juntas, las dos cosas me permiten diseñar IA <strong>a partir de cómo trabaja la gente</strong>, no de lo que el modelo sabe hacer.</div>
     </div>
   </div>
 </section>
@@ -203,129 +239,132 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <!-- Proyectos -->
 <section id="proyectos">
   <div class="wrap">
-    <div class="eyebrow">Proyectos</div>
-    <h2>Lo que he construido y el valor que generó</h2>
-    <p class="sub">Descripciones anonimizadas: por confidencialidad no nombro clientes ni empleadores.</p>
+    <h2>Proyectos</h2>
+    <p class="lede">Sin nombres de clientes ni empleadores, por confidencialidad. Describo lo que hice y para qué sirve.</p>
 
-    <div class="grid">
-      <article class="card wide">
-        <div class="tag">IA multiagente · plataforma SaaS de gestión de activos</div>
-        <h3>Suite de servicios de IA con flujos multiagente</h3>
-        <p>Lideré la arquitectura técnica de una suite de capacidades de IA integradas en una plataforma empresarial usada por clientes en producción.</p>
+    <div class="work">
+      <article class="feat rv">
+        <div class="kind">Plataforma SaaS de mantenimiento</div>
+        <h3>Servicios de IA y flujos multiagente</h3>
+        <p>Entré construyendo integraciones, pasé a desarrollar los servicios de IA y terminé encargado de su dirección técnica.</p>
         <dl>
-          <div><dt>Reto</dt><dd>Llevar agentes de IA de la prueba de concepto a servicios estables, con baja latencia, que otros equipos pudieran consumir.</dd></div>
-          <div><dt>Solución</dt><dd>Arquitectura full-stack para orquestar flujos multiagente, microservicios de IA, definición de patrones de código y estándares de calidad para todo el equipo.</dd></div>
-          <div><dt>Valor</dt><dd>Capacidades de IA que se ofrecen como parte del producto, con una base técnica reutilizable en lugar de soluciones sueltas.</dd></div>
+          <div><dt>Qué hice</dt><dd>Arquitectura de backend y frontend para capacidades de IA y flujos multiagente, microservicios, conectores de datos y los estándares de código del equipo de IA.</dd></div>
+          <div><dt>Para qué sirve</dt><dd>Que la IA llegue al producto como servicios estables que otros equipos pueden usar, y no como prototipos sueltos.</dd></div>
         </dl>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Multi-agent</span><span class="chip">LLM</span><span class="chip">Microservicios</span><span class="chip">APIs</span><span class="chip">Frontend</span></div>
+        <div class="tags"><span>Python</span><span>Multiagente</span><span>LLM</span><span>Microservicios</span><span>Frontend</span></div>
       </article>
 
-      <article class="card">
-        <div class="tag">Integraciones · interoperabilidad</div>
-        <h3>Conectores y pipelines entre plataformas de clientes</h3>
-        <p>Diseño de conectores a medida que sincronizan datos entre una plataforma SaaS y los sistemas propios de cada cliente.</p>
-        <dl>
-          <div><dt>Solución</dt><dd>Contratos de datos con JSON Schema, validación estricta y levantamiento de requerimientos directo con el cliente.</dd></div>
-          <div><dt>Valor</dt><dd>Integraciones confiables que evitan errores de datos entre sistemas y acortan el tiempo de puesta en marcha.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">Python</span><span class="chip">JSON Schema</span><span class="chip">ETL</span><span class="chip">REST</span></div>
-      </article>
-
-      <article class="card">
-        <div class="tag">Optimización · sector energía</div>
-        <h3>Software de optimización de generación hidroeléctrica</h3>
-        <p>Herramienta para apoyar decisiones operativas en plantas de generación, con funciones de optimización sobre datos reales de operación.</p>
-        <dl>
-          <div><dt>Solución</dt><dd>Modelos de optimización y mejoras en la plataforma web de la planta (Django y React). Primeros experimentos con agentes de IA sobre el proceso.</dd></div>
-          <div><dt>Valor</dt><dd>Mejor uso del recurso hídrico y decisiones operativas apoyadas en datos, con conocimiento directo del proceso.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Optimización</span><span class="chip">Django</span><span class="chip">React</span></div>
-      </article>
-
-      <article class="card">
-        <div class="tag">ML aplicado · documentos</div>
-        <h3>OCR y modelos de clasificación y clustering</h3>
-        <p>Sistema para convertir documentos de distintos formatos en datos estructurados y modelos que agrupan y clasifican información de la plataforma.</p>
-        <dl>
-          <div><dt>Solución</dt><dd>Pipeline de OCR y modelos con Scikit-learn, desplegados como servicios independientes en Google Cloud.</dd></div>
-          <div><dt>Valor</dt><dd>Menos captura manual de datos y mejores análisis a partir de información que antes estaba en papel o PDF.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">OCR</span><span class="chip">Scikit-learn</span><span class="chip">PyTorch</span><span class="chip">GCP</span></div>
-      </article>
-
-      <article class="card">
-        <div class="tag">Producto completo · CTO</div>
-        <h3>ERP a medida con asistentes virtuales basados en LLM</h3>
-        <p>Dirección técnica de un ERP propio y de las APIs que lo conectan con asistentes conversacionales.</p>
-        <dl>
-          <div><dt>Solución</dt><dd>Backend en Django, frontend en Next.js, despliegue a producción y APIs para que asistentes con LLM operen sobre los datos del negocio.</dd></div>
-          <div><dt>Valor</dt><dd>Usuarios que consultan y operan el sistema en lenguaje natural, con una base escalable y mantenible.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">Django</span><span class="chip">Next.js</span><span class="chip">LLM</span><span class="chip">Deploy</span></div>
-      </article>
+      <div class="side">
+        <article class="item rv">
+          <div class="kind">Integraciones</div>
+          <h3>Conectores entre la plataforma y los sistemas de cada cliente</h3>
+          <p>Contratos de datos con JSON Schema y requerimientos levantados directamente con el cliente, para que la información cruce entre sistemas sin romperse.</p>
+          <div class="tags"><span>Python</span><span>JSON Schema</span><span>APIs</span></div>
+        </article>
+        <article class="item rv">
+          <div class="kind">ML aplicado</div>
+          <h3>OCR, clasificación y un asistente con LLM</h3>
+          <p>Documentos convertidos en datos estructurados, modelos de clasificación y clustering, y servicios en Google Cloud sobre una plataforma en Rails.</p>
+          <div class="tags"><span>OCR</span><span>Scikit-learn</span><span>GCP</span><span>LLM</span></div>
+        </article>
+        <article class="item rv">
+          <div class="kind">Producto completo, como CTO</div>
+          <h3>ERP a medida con asistentes virtuales</h3>
+          <p>Backend en Django, frontend en Next.js, despliegues a producción y APIs para que asistentes con LLM trabajen sobre los datos del negocio.</p>
+          <div class="tags"><span>Django</span><span>Next.js</span><span>LLM</span></div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Servicios -->
-<section id="servicios">
+<!-- Trayectoria -->
+<section id="trayectoria">
   <div class="wrap">
-    <div class="eyebrow">Servicios</div>
-    <h2>En qué puedo ayudarte</h2>
-    <div class="svc">
-      <div><h3>Sistemas multiagente y LLM</h3><p>Arquitectura, orquestación y puesta en producción de agentes y asistentes que se integran a tu producto o a tu operación.</p></div>
-      <div><h3>Integraciones y automatización</h3><p>Conectores, pipelines de datos y contratos de interoperabilidad entre tus sistemas y los de tus clientes.</p></div>
-      <div><h3>Liderazgo técnico de IA</h3><p>Estrategia, revisión de arquitectura y estándares de ingeniería para equipos que están empezando a construir con IA.</p></div>
+    <h2>Trayectoria</h2>
+    <div class="track rv">
+      <div class="step field"><div class="yr">2017</div><h3>Dibujante técnico</h3><p>Planos eléctricos de una central hidroeléctrica.</p></div>
+      <div class="step field"><div class="yr">2018</div><h3>Coordinador de mantenimiento</h3><p>Grupo de mantenimiento de red de media tensión.</p></div>
+      <div class="step field"><div class="yr">2021</div><h3>Ingeniero de proyectos</h3><p>Administrador de contratos de mantenimiento electromecánico.</p></div>
+      <div class="step ai"><div class="yr">2022</div><h3>Backend y ML</h3><p>ML, OCR y asistente con LLM.</p></div>
+      <div class="step ai"><div class="yr">2024</div><h3>CTO y luego Senior Python Developer</h3><p>ERP con asistentes; servicios de IA para mantenimiento.</p></div>
+      <div class="step ai now"><div class="yr">Hoy</div><h3>Independiente</h3><p>IA y multiagente para mantenimiento y operación.</p></div>
     </div>
-
-    <div class="how">
-      <div><b>Entender</b>Reviso tu problema y qué resultado necesitas.</div>
-      <div><b>Diseñar</b>Propongo arquitectura, alcance y riesgos claros.</div>
-      <div><b>Construir</b>Entregas incrementales, con pruebas y trazabilidad.</div>
-      <div><b>Operar</b>Despliegue, documentación y traspaso a tu equipo.</div>
-    </div>
-  </div>
-</section>
-
-<!-- Stack -->
-<section id="stack">
-  <div class="wrap">
-    <div class="eyebrow">Stack</div>
-    <h2>Herramientas con las que trabajo</h2>
-    <div class="stack">
-      <div><h3>IA y datos</h3><div class="chips"><span class="chip">LLMs</span><span class="chip">Agentes</span><span class="chip">PyTorch</span><span class="chip">Scikit-learn</span><span class="chip">OCR</span></div></div>
-      <div><h3>Backend</h3><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Ruby on Rails</span><span class="chip">REST</span><span class="chip">JSON Schema</span></div></div>
-      <div><h3>Frontend y nube</h3><div class="chips"><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Google Cloud</span></div></div>
-    </div>
+    <div class="legend"><span><i></i>Mantenimiento</span><span><i class="ai"></i>Software e IA</span></div>
   </div>
 </section>
 
 <!-- Contacto -->
-<section id="contacto" class="contact">
-  <div class="wrap">
-    <div class="eyebrow">Contacto</div>
-    <h2>Cuéntame el problema y lo hablamos</h2>
-    <p class="sub">Aquí ves lo que sé hacer y cómo puedo generar valor. Si algo de esto se parece a lo que tienes entre manos, escríbeme y miramos juntos cómo resolverlo.</p>
-    <div class="cta">
-      <a class="btn primary" id="mail" href="#contacto">Escríbeme por email</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/jasg97" target="_blank" rel="noopener">LinkedIn</a>
+<section id="contacto">
+  <div class="wrap close">
+    <div>
+      <h2>Cuéntame el problema y lo hablamos.</h2>
+      <p class="lede">Si algo de lo que ves aquí se parece a lo que tienes entre manos, escríbeme. Lo revisamos juntos antes de hablar de soluciones.</p>
+      <div class="cta">
+        <a class="btn primary" id="mail" href="#contacto">Cuéntame el problema</a>
+        <a class="btn line" href="https://www.linkedin.com/in/jasg97" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="asks">
+      <div class="ask rv"><b>Reportes y órdenes de trabajo</b><span>Información de campo que llega desordenada y hay que digitar a mano.</span></div>
+      <div class="ask rv"><b>IA que no pasa del piloto</b><span>Un prototipo con LLM o agentes que funciona en la demo pero no en producción.</span></div>
+      <div class="ask rv"><b>Sistemas que no se hablan</b><span>Datos que tienen que cruzar entre tu plataforma y la de tus clientes.</span></div>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="y"></span> Adrián Santamaria</span><span>Medellín, Colombia · trabajo remoto</span></div>
+  <div class="wrap"><span>© <span id="y"></span> Adrián Santamaria</span><span>Medellín, Colombia</span></div>
 </footer>
 
 <script>
+(function(){
   // Email armado en el navegador para reducir el spam de scrapers.
-  (function(){
-    var u=["adriansantamaria690","gmail.com"];
-    var a=document.getElementById("mail");
-    a.href="mailto:"+u[0]+"@"+u[1]+"?subject="+encodeURIComponent("Proyecto de IA");
-  })();
+  var u=["adriansantamaria690","gmail.com"];
+  document.getElementById("mail").href="mailto:"+u[0]+"@"+u[1]+"?subject="+encodeURIComponent("Un problema para revisar");
   document.getElementById("y").textContent=new Date().getFullYear();
+
+  var ex=[
+    {who:"Técnico mecánico, por chat",
+     text:"La bomba 2 de la planta norte está vibrando mucho desde ayer y suena raro el rodamiento. Hay que revisarla antes del viernes.",
+     out:[["activo","Bomba 2"],["ubicacion","Planta norte"],["tipo","correctivo"],["especialidad","mecánica"],["sintomas",["vibración alta","ruido en rodamiento"]],["prioridad","alta"],["fecha_limite","viernes"]]},
+    {who:"Supervisor eléctrico, por voz",
+     text:"Se disparó dos veces hoy el breaker del tablero 3 del bloque B, sin carga anormal.",
+     out:[["activo","Tablero 3"],["ubicacion","Bloque B"],["tipo","correctivo"],["especialidad","eléctrica"],["sintomas",["disparo de breaker x2"]],["prioridad","urgente"],["requiere","inspección termográfica"]]},
+    {who:"Operador, por formulario",
+     text:"Recordar el cambio de filtros del compresor C-12, ya cumplió las 2.000 horas.",
+     out:[["activo","Compresor C-12"],["tipo","preventivo"],["especialidad","mecánica"],["tarea","cambio de filtros"],["disparador","2000 h de operación"],["prioridad","media"]]}
+  ];
+  var rep=document.getElementById("report"), out=document.getElementById("out");
+  var tabs=[].slice.call(document.querySelectorAll(".tabs button"));
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+  function val(v){
+    if(Array.isArray(v)) return "["+v.map(function(x){return '<span class="s">"'+esc(x)+'"</span>'}).join(", ")+"]";
+    return '<span class="s">"'+esc(v)+'"</span>';
+  }
+  function show(i){
+    var e=ex[i];
+    tabs.forEach(function(t,j){t.setAttribute("aria-selected",j===i)});
+    rep.innerHTML="<small>"+esc(e.who)+"</small>"+esc(e.text);
+    var lines=['<span class="line">{</span>'];
+    e.out.forEach(function(p,j){
+      lines.push('<span class="line">  <span class="k">"'+p[0]+'"</span>: '+val(p[1])+(j<e.out.length-1?",":"")+'</span>');
+    });
+    lines.push('<span class="line">}</span>');
+    out.innerHTML=lines.join("");
+    out.querySelectorAll(".line").forEach(function(l,k){l.style.animationDelay=(k*55)+"ms"});
+  }
+  tabs.forEach(function(t){t.addEventListener("click",function(){show(+t.dataset.i)})});
+  show(0);
+
+  // Aparición al entrar en pantalla.
+  var els=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add("in")});
+})();
 </script>
 </body>
 </html>
