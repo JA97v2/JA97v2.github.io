@@ -1,351 +1,335 @@
 <!DOCTYPE html>
-<!-- Page language-->
 <html lang="es">
-	<head>
-		<title>JA97</title>
-		<!-- Meta data-->
-		<meta charset="UTF-8">													<!-- Character encoding for the HTML document-->
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">	<!-- Make the website look good on all devices-->
-		<meta name="p:domain_verify" content="caaac83d368e495d26fb547dd3b0b382"/>  <!-- Pinterest tag -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrián Santamaria · IA aplicada y sistemas multiagente en producción</title>
+<meta name="description" content="Ingeniero y tech lead de IA. Diseño e implemento sistemas multiagente, integraciones y servicios de IA que funcionan en producción. Freelance.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:title" content="Adrián Santamaria · IA aplicada en producción">
+<meta property="og:description" content="Sistemas multiagente, integraciones y servicios de IA que funcionan en producción.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1116'/%3E%3Cpath d='M36 8 18 36h12l-4 20 20-30H33z' fill='%23f5b83d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0e1116; --bg2:#141922; --line:#232b38; --text:#e8ecf2; --mute:#8d98aa;
+  --acc:#f5b83d; --acc2:#5eead4;
+  --sans:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
 
-		<!-- Stylesheets --> 
-		<link rel="stylesheet" href="/styles/aos.css">
-		<link rel="stylesheet" href="/styles/bootstrap.min.css">
-		<link rel="stylesheet" href="/styles/stylesheet.css">
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--mono);font-size:14px;color:var(--text);display:flex;align-items:center;gap:8px}
+.brand i{width:8px;height:8px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 4px rgba(94,234,212,.15)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--mute)}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;transition:transform .15s,background .15s,border-color .15s}
+.btn.primary{background:var(--acc);color:#14110a}
+.btn.primary:hover{transform:translateY(-1px);background:#ffc85a}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--mute)}
+nav .btn{padding:8px 14px;font-size:13px}
 
-		<!-- Scripts -->
-		<script src="/scripts/bootstrap.min.js"></script>
-		<script src="/scripts/bootstrap.js"></script>
-		<script src="/scripts/script.js"></script>
-		<script src="/scripts/aos.js"></script>
+/* hero */
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;color:var(--acc2);border:1px solid rgba(94,234,212,.25);padding:6px 12px;border-radius:999px;margin-bottom:28px}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--acc2);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:700}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{margin-top:24px;font-size:18px;color:var(--mute);max-width:560px}
+.cta{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap}
 
-	</head>
-	
-	<body>
-		<!-- Container for header and first sections -->
-		<div class="header-first-sections">
-			<!-- Container for the header section -->
-			<section class="header-section">
-				<!-- Container for the navigation bar -->
-				<div class="nav-bar">
-					<!-- JA97 Logo -->
-					<img class="logo-img" src="/images/JA97Tsmall.png" alt="JA97-logo">
-					<!-- Container for social links -->
-					<div class="social-links">
-						<!-- mail icon -->
-						<a href="mailto:ja97contact@gmail.com">
-							<img src="/images/email-round-line-2.png" alt="mail-icon">
-						</a>
-						<!-- LinkedIn icon -->
-						<a href="https://www.linkedin.com/in/jes%C3%BAs-adrian-santamaria-giraldo-b05280103">
-							<img src="/images/linkedin-round-line-2.png" alt="LinkedIn-icon">
-						</a>
-						<!-- GitHub icon -->
-						<a href="https://github.com/JA97v2">
-							<img src="/images/github-round-line-2.png" alt="GitHub-icon">
-						</a>
-						<!-- Instagram icon -->
-						<a href="https://www.instagram.com/ja97v2">
-							<img src="/images/instagram-round-line-2.png" alt="LinkedIn-icon">
-						</a>
-						<!-- Facebook icon -->
-						<a href="https://web.facebook.com/ja97v2">
-							<img src="/images/facebook-round-line-2.png" alt="LinkedIn-icon">
-						</a>
-						<!-- Twitter icon -->
-						<a href="https://twitter.com/JA97v2">
-							<img src="/images/twitter-round-line-2.png" alt="LinkedIn-icon">
-						</a>
-						<!-- pinterest icon -->
-						<a href="https://co.pinterest.com/JA97v2">
-							<img src="/images/pinterest-round-line-2.png" alt="pinterest-icon">
-						</a>
-					</div>
-				</div>
-			</section>
-			<!-- Line to end header section -->
-			<hr>
-			<!-- Container for the first section -->
-			<div class="first-section">
-				<!-- Title and resume -->
-				<div>
-					<!-- Title -->
-					<h2><b>¿Tienes algo en mente?</b></h2>
-					<!-- Resume -->
-					<p>
-						Todo empieza con una idea, un bosquejo en un papel, una lista de requisitos
-						que debe tener ese "algo" que lleva varios días dando vueltas en tu cabeza.
-					</p>
-				</div>
-				<!-- Image of the resume-->
-				<img src="/images/JA97T.png" alt="resume-img">
-			</div>
-		</div>
-		<!-- Container for the second section -->
-		<div class="second-section">
-			<!-- Programming service card -->
-			<div class="service-card">
-				<!-- Card image -->
-				<img src="/images/coding.png" alt="coding-img" style="padding: 5px 5px;">
-				<!-- Card title -->
-				<h3><b>Programación</b></h3>
-				<!-- Descripción -->
-				<p>
-					<ul>
-						<li>Software para registro de datos (CRUD)</li>
-						<li>Modelos de inteligencia artificial (IA)</li>
-					</ul>
-				</p>
-			</div>
-			<!-- Electricity service card -->
-			<div class="service-card">
-				<!-- Card image -->
-				<img src="/images/3d-model.png" alt="coding-img">
-				<!-- Card title -->
-				<h3><b>Diseño 3D</b></h3>
-				<!-- Descripción -->
-				<p>
-					<ul>
-						<li>Modelado, animación y render industrial</li>
-						<li>Modelado, animación y render arquitectónico</li>
-					</ul>
-				</p>
-			</div>
-		</div>
-		<!-- Line to end section -->
-		<hr>
+/* diagram */
+.diagram{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.diagram .cap{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:12px;text-align:center}
+.diagram text{font-family:var(--mono);font-size:10.5px;fill:var(--text)}
+.diagram .dim{fill:var(--mute)}
+.flow{stroke-dasharray:4 5;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-18}}
 
-		<!-- Title for the third section -->
-		<h2 class="section-title"><b>Habilidades</b></h2>
-		<!-- Container for the third section -->
-		<div class="third-section">
-			<!-- skills (bootstrap)-->
-			<div class="skills-group-container">
-				<h3>Programación</h3>
-				<!-- Line to end -->
-				<hr>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Python</h5>
-					<div class="progress">
-						<div class="progress-bar" id="python-bar" role="progressbar" style="width: 1%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>HTML</h5>
-					<div class="progress">
-						<div class="progress-bar" id="html-bar" role="progressbar" style="width: 1%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>CSS</h5>
-					<div class="progress">
-						<div class="progress-bar" id="css-bar" role="progressbar" style="width: 1%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>JavaScript</h5>
-					<div class="progress">
-						<div class="progress-bar" id="javascript-bar" role="progressbar" style="width: 1%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>C#</h5>
-					<div class="progress">
-						<div class="progress-bar" id="c#-bar" role="progressbar" style="width: 1%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>C</h5>
-					<div class="progress">
-						<div class="progress-bar" id="c-bar" role="progressbar" style="width: 1%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>SQL</h5>
-					<div class="progress">
-						<div class="progress-bar" id="sql-bar" role="progressbar" style="width: 1%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>TensorFlow</h5>
-					<div class="progress">
-						<div class="progress-bar" id="tensorflow-bar" role="progressbar" style="width: 1%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Line to end -->
-				<hr>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Git</h5>
-					<div class="progress">
-						<div class="progress-bar" id="git-bar" role="progressbar" style="width: 1%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Docker</h5>
-					<div class="progress">
-						<div class="progress-bar" id="docker-bar" role="progressbar" style="width: 1%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-			</div>
-			<!-- skills (bootstrap)-->
-			<div class="skills-group-container">
-				<h3>Diseño 3D</h3>
-				<!-- Line to end -->
-				<hr>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Modelado 3D</h5>
-					<div class="progress">
-						<div class="progress-bar" id="modelado3D-bar" role="progressbar" style="width: 1%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Texturizado</h5>
-					<div class="progress">
-						<div class="progress-bar" id="texturizado-bar" role="progressbar" style="width: 1%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Fotorrealismo</h5>
-					<div class="progress">
-						<div class="progress-bar" id="fotorrealismo-bar" role="progressbar" style="width: 1%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Animación</h5>
-					<div class="progress">
-						<div class="progress-bar" id="animacion-bar" role="progressbar" style="width: 1%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Rigging</h5>
-					<div class="progress">
-						<div class="progress-bar" id="rigging-bar" role="progressbar" style="width: 1%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Line to end -->
-				<hr>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Blender</h5>
-					<div class="progress">
-						<div class="progress-bar" id="blender-bar" role="progressbar" style="width: 1%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>Inventor</h5>
-					<div class="progress">
-						<div class="progress-bar" id="inventor-bar" role="progressbar" style="width: 1%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>3ds Max</h5>
-					<div class="progress">
-						<div class="progress-bar" id="3dsmax-bar" role="progressbar" style="width: 1%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-				<!-- Skill -->
-				<div class="skill-container">
-					<h5>V-Ray</h5>
-					<div class="progress">
-						<div class="progress-bar" id="vray-bar" role="progressbar" style="width: 1%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Line to end section -->
-		<hr>
-		
-		<!-- Title for the fourth section -->
-		<h2 class="section-title"><b>Experiencia</b></h2>
-		<!-- Container for the fourth section -->
-		<div class="fourth-section">
-			<!-- Experience section #1 -->
-			<div class="exp-section">
-				<div>
-					<!-- Company name -->
-					<h3>M.P.C y Asociados S.A.S</h3>
-					<!-- Place -->
-					<h4>Central San Carlos - ISAGEN</h4>
-					<!-- Work period -->
-					<h4>2018 - actualidad</h4>
-					<!-- Position -->
-					<h4>Coordinador de proyectos</h4>
-				</div>
-				<!-- Activities -->
-				<ul>
-					<li>Coordinación de actividades de mantenimiento</li>
-					<li>Desarrollo de software orientado al sector energético</li>
-					<li>Modelado 3D y animación de guias de mantenimiento</li>
-					<li>Diseño de circuitos de control</li>
-					<li>Modelado y ensamble 3D de instalaciones eléctricas</li>
-					<li>Diseño de sistemas de iluminación</li>
-				<ul>
-			</div>
-			<!-- Line to end info footer section -->
-			<hr>
-			<!-- Experience section #2 -->
-			<div class="exp-section">
-				<div>
-					<!-- Company name -->
-					<h3>Fonseca Mona Y CIA. Ltda.</h3>
-					<!-- Place -->
-					<h4>Central San Carlos - ISAGEN</h4>
-					<!-- Work period -->
-					<h4>2017 - 2018</h4>
-					<!-- Position -->
-					<h4>Dibujante técnico</h4>
-				</div>
-				<!-- Activities -->
-				<ul>
-					<li>Actualización de planos eléctricos</li>
-					<li>Levantamiento de planos</li>
-					<li>Verificación de lógica de control y conexiones de instalaciones eléctricas</li>
-				<ul>
-			</div>
-			<!-- Line to end info footer section -->
-			<hr>
-			<!-- Experience section #3 -->
-			<div class="exp-section">
-				<div>
-					<!-- Company name -->
-					<h3>Semillero de Investigación Ambiental (SIA)</h3>
-					<!-- Place -->
-					<h4>Institución Universitaria Pascual Bravo</h4>
-					<!-- Work period -->
-					<h4>2015 - 2017</h4>
-					<!-- Position -->
-					<h4>Asistente de Investigación - Coinvestigador</h4>
-				</div>
-				<!-- Activities -->
-				<ul>
-					<li>
-						Formulación, ejecución y apoyo en los proyectos de 
-						investigación del Grupo de Investigación e Innovación Ambiental (GIIAM)
-					</li>
-					<li>Desarrollo de interfaces de usuario en Python</li>
-					<li>Desarrollo de scripts para registro de datos con Arduino</li>
-					<li>Modelado y simulación de vehículos eléctricos</li>
-				<ul>
-			</div>
-		</div>
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;line-height:1.15;margin:10px 0 14px}
+.sub{color:var(--mute);max-width:640px;font-size:17px}
 
-	</body>
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.story p{color:#c3cad6;margin-bottom:16px}
+.story strong{color:var(--text)}
+.timeline{list-style:none;border-left:1px solid var(--line);padding-left:26px}
+.timeline li{position:relative;padding-bottom:26px}
+.timeline li::before{content:"";position:absolute;left:-31px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--mute)}
+.timeline li.now::before{border-color:var(--acc);background:var(--acc)}
+.timeline .when{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.timeline h3{font-size:16px;margin:2px 0}
+.timeline p{font-size:14px;color:var(--mute);margin:0}
 
+/* projects */
+.grid{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#3a4558;transform:translateY(-2px)}
+.card.wide{grid-column:1/-1}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc2)}
+.card h3{font-size:20px;line-height:1.25;margin:10px 0 12px;letter-spacing:-.01em}
+.card p{color:#b4bdcb;font-size:15px}
+.card dl{margin-top:16px;display:grid;gap:12px}
+.card dt{font-family:var(--mono);font-size:11px;color:var(--acc);text-transform:uppercase;letter-spacing:.1em}
+.card dd{font-size:14.5px;color:#c3cad6}
+.chips{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--mono);font-size:11.5px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+
+/* services */
+.svc{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc div{border-top:2px solid var(--acc);padding-top:18px}
+.svc h3{font-size:18px;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:15px}
+.how{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.how div{counter-increment:s;font-size:14px;color:var(--mute)}
+.how div::before{content:"0" counter(s);display:block;font-family:var(--mono);color:var(--acc);font-size:13px;margin-bottom:6px}
+.how b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
+
+/* stack */
+.stack{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.stack h3{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+.stack .chips{padding-top:0}
+
+/* contact */
+.contact{text-align:center}
+.contact .sub{margin:0 auto}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:13px;font-family:var(--mono)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;padding:56px 0 48px;gap:40px}
+  .story,.grid,.svc,.stack{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr 1fr}
+  nav ul{display:none}
+  section{padding:60px 0}
+}
+@media (prefers-reduced-motion:reduce){.flow,.status i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top"><i></i>adrian.santamaria</a>
+      <ul>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#stack">Stack</a></li>
+      </ul>
+      <a class="btn primary" href="#contacto">Hablemos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="status"><i></i>Disponible para proyectos freelance</div>
+      <h1>IA que <em>funciona en producción</em>, no solo en la demo.</h1>
+      <p class="lead">Soy Adrián Santamaria, ingeniero y tech lead de IA. Diseño e implemento sistemas multiagente, integraciones y servicios de IA para plataformas reales, con la disciplina de quien antes mantuvo plantas hidroeléctricas que no se pueden caer.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contacto">Cuéntame tu caso →</a>
+        <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+      </div>
+    </div>
+
+    <div class="diagram" aria-hidden="true">
+      <svg viewBox="0 0 360 300" width="100%" role="img">
+        <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8z" fill="#5eead4"/></marker></defs>
+        <rect x="120" y="14" width="120" height="44" rx="8" fill="#1b2230" stroke="#f5b83d"/>
+        <text x="180" y="40" text-anchor="middle">Orquestador</text>
+        <g stroke="#5eead4" stroke-width="1.4" fill="none" marker-end="url(#ar)">
+          <path class="flow" d="M150 58 L70 118"/>
+          <path class="flow" d="M180 58 L180 118"/>
+          <path class="flow" d="M210 58 L290 118"/>
+        </g>
+        <g fill="#1b2230" stroke="#2f3a4d">
+          <rect x="20" y="120" width="100" height="40" rx="8"/>
+          <rect x="130" y="120" width="100" height="40" rx="8"/>
+          <rect x="240" y="120" width="100" height="40" rx="8"/>
+        </g>
+        <text x="70" y="145" text-anchor="middle">Agente datos</text>
+        <text x="180" y="145" text-anchor="middle">Agente OCR</text>
+        <text x="290" y="145" text-anchor="middle">Agente API</text>
+        <g stroke="#2f3a4d" fill="none"><path d="M70 160 V200 M180 160 V200 M290 160 V200"/></g>
+        <rect x="20" y="200" width="320" height="34" rx="8" fill="#141922" stroke="#2f3a4d" stroke-dasharray="3 4"/>
+        <text x="180" y="221" text-anchor="middle" class="dim">contratos JSON Schema · validación · trazas</text>
+        <rect x="20" y="248" width="320" height="34" rx="8" fill="#1b2230" stroke="#2f3a4d"/>
+        <text x="180" y="269" text-anchor="middle">Plataforma en producción</text>
+      </svg>
+      <div class="cap">arquitectura tipo · ilustrativa</div>
+    </div>
+  </div>
+</div>
+
+<!-- Trayectoria -->
+<section id="trayectoria">
+  <div class="wrap">
+    <div class="eyebrow">Trayectoria</div>
+    <h2>De hidroeléctricas a IA en producción</h2>
+    <p class="sub">Un camino poco común que me dejó una ventaja: entiendo sistemas donde fallar cuesta caro.</p>
+
+    <div class="story">
+      <div>
+        <p>Empecé como ingeniero electricista: levantando planos de una central hidroeléctrica, coordinando equipos de mantenimiento de redes de media tensión y gestionando contratos de mantenimiento electromecánico de varias plantas de generación.</p>
+        <p>Ahí aprendí lo que separa un prototipo de un sistema serio: <strong>procedimientos, trazabilidad, tolerancia a fallos y responsabilidad por el resultado</strong>. Dentro de esa operación empecé a construir software: optimización de generación de energía, mejoras de backend y frontend y los primeros experimentos con agentes de IA.</p>
+        <p>Después di el salto completo al software: ML y OCR, asistentes con LLM, un ERP propio como CTO y, más recientemente, el liderazgo técnico de una suite de servicios de IA con flujos multiagente en una plataforma SaaS. Hoy trabajo por mi cuenta, llevando ese mismo estándar a proyectos de otras empresas.</p>
+      </div>
+      <ul class="timeline">
+        <li class="now"><span class="when">2026 → hoy</span><h3>Consultor y desarrollador freelance</h3><p>IA aplicada, sistemas multiagente e integraciones.</p></li>
+        <li><span class="when">2025 – 2026</span><h3>Tech Lead de IA · plataforma SaaS</h3><p>De integraciones a liderar la estrategia técnica y los estándares de ingeniería del equipo de IA.</p></li>
+        <li><span class="when">2024 – 2025</span><h3>CTO · ERP con asistentes LLM</h3><p>Django, Next.js, despliegue a producción y APIs para asistentes virtuales.</p></li>
+        <li><span class="when">2022 – 2024</span><h3>ML Engineer y backend</h3><p>Clasificación, clustering, OCR y un asistente con LLM sobre Rails y Google Cloud.</p></li>
+        <li><span class="when">2017 – 2025</span><h3>Ingeniería en generación de energía</h3><p>Mantenimiento, contratos y software de optimización en plantas hidroeléctricas.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Proyectos -->
+<section id="proyectos">
+  <div class="wrap">
+    <div class="eyebrow">Proyectos</div>
+    <h2>Lo que he construido y el valor que generó</h2>
+    <p class="sub">Descripciones anonimizadas: por confidencialidad no nombro clientes ni empleadores.</p>
+
+    <div class="grid">
+      <article class="card wide">
+        <div class="tag">IA multiagente · plataforma SaaS de gestión de activos</div>
+        <h3>Suite de servicios de IA con flujos multiagente</h3>
+        <p>Lideré la arquitectura técnica de una suite de capacidades de IA integradas en una plataforma empresarial usada por clientes en producción.</p>
+        <dl>
+          <div><dt>Reto</dt><dd>Llevar agentes de IA de la prueba de concepto a servicios estables, con baja latencia, que otros equipos pudieran consumir.</dd></div>
+          <div><dt>Solución</dt><dd>Arquitectura full-stack para orquestar flujos multiagente, microservicios de IA, definición de patrones de código y estándares de calidad para todo el equipo.</dd></div>
+          <div><dt>Valor</dt><dd>Capacidades de IA que se ofrecen como parte del producto, con una base técnica reutilizable en lugar de soluciones sueltas.</dd></div>
+        </dl>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Multi-agent</span><span class="chip">LLM</span><span class="chip">Microservicios</span><span class="chip">APIs</span><span class="chip">Frontend</span></div>
+      </article>
+
+      <article class="card">
+        <div class="tag">Integraciones · interoperabilidad</div>
+        <h3>Conectores y pipelines entre plataformas de clientes</h3>
+        <p>Diseño de conectores a medida que sincronizan datos entre una plataforma SaaS y los sistemas propios de cada cliente.</p>
+        <dl>
+          <div><dt>Solución</dt><dd>Contratos de datos con JSON Schema, validación estricta y levantamiento de requerimientos directo con el cliente.</dd></div>
+          <div><dt>Valor</dt><dd>Integraciones confiables que evitan errores de datos entre sistemas y acortan el tiempo de puesta en marcha.</dd></div>
+        </dl>
+        <div class="chips"><span class="chip">Python</span><span class="chip">JSON Schema</span><span class="chip">ETL</span><span class="chip">REST</span></div>
+      </article>
+
+      <article class="card">
+        <div class="tag">Optimización · sector energía</div>
+        <h3>Software de optimización de generación hidroeléctrica</h3>
+        <p>Herramienta para apoyar decisiones operativas en plantas de generación, con funciones de optimización sobre datos reales de operación.</p>
+        <dl>
+          <div><dt>Solución</dt><dd>Modelos de optimización y mejoras en la plataforma web de la planta (Django y React). Primeros experimentos con agentes de IA sobre el proceso.</dd></div>
+          <div><dt>Valor</dt><dd>Mejor uso del recurso hídrico y decisiones operativas apoyadas en datos, con conocimiento directo del proceso.</dd></div>
+        </dl>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Optimización</span><span class="chip">Django</span><span class="chip">React</span></div>
+      </article>
+
+      <article class="card">
+        <div class="tag">ML aplicado · documentos</div>
+        <h3>OCR y modelos de clasificación y clustering</h3>
+        <p>Sistema para convertir documentos de distintos formatos en datos estructurados y modelos que agrupan y clasifican información de la plataforma.</p>
+        <dl>
+          <div><dt>Solución</dt><dd>Pipeline de OCR y modelos con Scikit-learn, desplegados como servicios independientes en Google Cloud.</dd></div>
+          <div><dt>Valor</dt><dd>Menos captura manual de datos y mejores análisis a partir de información que antes estaba en papel o PDF.</dd></div>
+        </dl>
+        <div class="chips"><span class="chip">OCR</span><span class="chip">Scikit-learn</span><span class="chip">PyTorch</span><span class="chip">GCP</span></div>
+      </article>
+
+      <article class="card">
+        <div class="tag">Producto completo · CTO</div>
+        <h3>ERP a medida con asistentes virtuales basados en LLM</h3>
+        <p>Dirección técnica de un ERP propio y de las APIs que lo conectan con asistentes conversacionales.</p>
+        <dl>
+          <div><dt>Solución</dt><dd>Backend en Django, frontend en Next.js, despliegue a producción y APIs para que asistentes con LLM operen sobre los datos del negocio.</dd></div>
+          <div><dt>Valor</dt><dd>Usuarios que consultan y operan el sistema en lenguaje natural, con una base escalable y mantenible.</dd></div>
+        </dl>
+        <div class="chips"><span class="chip">Django</span><span class="chip">Next.js</span><span class="chip">LLM</span><span class="chip">Deploy</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Servicios -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="eyebrow">Servicios</div>
+    <h2>En qué puedo ayudarte</h2>
+    <div class="svc">
+      <div><h3>Sistemas multiagente y LLM</h3><p>Arquitectura, orquestación y puesta en producción de agentes y asistentes que se integran a tu producto o a tu operación.</p></div>
+      <div><h3>Integraciones y automatización</h3><p>Conectores, pipelines de datos y contratos de interoperabilidad entre tus sistemas y los de tus clientes.</p></div>
+      <div><h3>Liderazgo técnico de IA</h3><p>Estrategia, revisión de arquitectura y estándares de ingeniería para equipos que están empezando a construir con IA.</p></div>
+    </div>
+
+    <div class="how">
+      <div><b>Entender</b>Reviso tu problema y qué resultado necesitas.</div>
+      <div><b>Diseñar</b>Propongo arquitectura, alcance y riesgos claros.</div>
+      <div><b>Construir</b>Entregas incrementales, con pruebas y trazabilidad.</div>
+      <div><b>Operar</b>Despliegue, documentación y traspaso a tu equipo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Stack -->
+<section id="stack">
+  <div class="wrap">
+    <div class="eyebrow">Stack</div>
+    <h2>Herramientas con las que trabajo</h2>
+    <div class="stack">
+      <div><h3>IA y datos</h3><div class="chips"><span class="chip">LLMs</span><span class="chip">Agentes</span><span class="chip">PyTorch</span><span class="chip">Scikit-learn</span><span class="chip">OCR</span></div></div>
+      <div><h3>Backend</h3><div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">Ruby on Rails</span><span class="chip">REST</span><span class="chip">JSON Schema</span></div></div>
+      <div><h3>Frontend y nube</h3><div class="chips"><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Google Cloud</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contacto</div>
+    <h2>¿Tienes un proyecto de IA que necesita llegar a producción?</h2>
+    <p class="sub">Cuéntame qué quieres lograr. Te respondo con una primera idea de enfoque y alcance.</p>
+    <div class="cta">
+      <a class="btn primary" id="mail" href="#contacto">Escríbeme por email</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/jasg97" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="y"></span> Adrián Santamaria</span><span>Medellín, Colombia · trabajo remoto</span></div>
+</footer>
+
+<script>
+  // Email armado en el navegador para reducir el spam de scrapers.
+  (function(){
+    var u=["adriansantamaria690","gmail.com"];
+    var a=document.getElementById("mail");
+    a.href="mailto:"+u[0]+"@"+u[1]+"?subject="+encodeURIComponent("Proyecto de IA");
+  })();
+  document.getElementById("y").textContent=new Date().getFullYear();
+</script>
+</body>
 </html>
